@@ -91,7 +91,7 @@ smart leads/
 ### 1. Clone repository
 
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/manan-soni15/smart-leads.git>
 cd smart-leads
 ```
 
